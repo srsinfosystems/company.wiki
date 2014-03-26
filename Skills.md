@@ -39,7 +39,7 @@
 16) REST/SOAP (core php/cakePHP, Frappi)
 
 
-Android development
+**Android development**
 
 16) Java
 
