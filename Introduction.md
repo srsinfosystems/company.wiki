@@ -1,6 +1,6 @@
 **About Us**
 
-SRS Infosystems is an IT company based in Nagpur, India offering services in the area of application development, maintenance, product engineering, staff augmentation and outsourcing. It was founded on the vision of reducing cost of technology for companies and individuals. We are a leading provider of global software services and solutions to clients with a strategic focus on creating new information age software, we shoulder a special responsibility. Contributing to our customers success every time. We have a team of skilled persons for .Net, PHP, Zend, Smarty, Ajax, Python, Perl, Mysql, Sql Server and other plateforms.
+SRS Infosystems is an IT company based in Nagpur, India offering services in the area of application development, maintenance, product engineering, staff augmentation and outsourcing. It was founded on the vision of reducing cost of technology for companies and individuals. We are a leading provider of global software services and solutions to clients with a strategic focus on creating new information age software, we shoulder a special responsibility. Contributing to our customers success every time. We have a team of skilled persons for PHP, cakePHP, Zend, Smarty, Ajax, Wordpress, Opencart, Android, iPhone, Python, Perl, Mysql, Sql Server. We also provide services in manual testing.
 
 **Why Us**
 
