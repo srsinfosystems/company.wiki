@@ -1,0 +1,78 @@
+1._**# ShareAFlash**_
+[ShareAFlash](https://play.google.com/store/apps/details?id=com.srs.shareaflash&hl=en)
+
+## **Description:**
+Shareaflash is the app for any event. Collect and share photos and videos in private albums and share with family and friends.
+
+How is Shareaflash being used?
+- Family and friends sharing photos and videos at various events such as birthday parties, family outings, or simply the sharing of everyday moments.
+- Bride and grooms setting up multiple albums to capture the wedding planning process as well as collecting photos from guests during the wedding day.
+- Travelers capturing the moments of their journey and instantly sharing it with family and friends back at home.
+- ...and so much more!
+
+What are some of the features of Shareaflash?
+- Totally Private. Create albums and choose who you want to share them with. All friends sharing an album can then add photos and videos.
+- Full control of your albums. You have the option to allow friends to contribute or only view what you add.
+- Unlimited storage of your content. Albums can be viewed through the app or the web. Organize and explore your shared content with ease.
+- Share with family and friends who do not have a mobile device as Shareaflash is also available on the web.
+- Only download the photos you choose to your device saving storage space.
+- Capture and organize all your content in one place.
+
+**## Extra Features**
+
+1. Group Chat (album specific)
+2. Group Chat with enabled History
+3. Video / Image uploading from device Gallery
+4. Video share and download facility
+5. Video play with different players
+6. More user friendly Interface
+
+**## Technicality :**
+1. PubNub Server socket For Chat
+2. GCM (Google Cloud Messaging)
+3. Cache image facility
+4. FFMPEG Video library (Video Compression)
+5. Different video player support
+6. Image Compression 
+7. Share Video / Images
+
+
+2._**# SampurnaGyan**_
+[Sampurnagyan Google Play Store ](https://play.google.com/store/apps/details?id=com.srs.sampurngyan.rssFeed&hl=en)
+
+[SampurnaGyan Amazone Play Store](http://www.amazon.com/SAMPURNAGYAN-EDUCATION-PRIVATE-LIMITED-MBA-CET/dp/B00OLRY60S/ref=sr_1_3?ie=UTF8&qid=1413643309&sr=8-3&keywords=cmat)
+
+## **Description:**
+CMAT / MH MBA-CET is an app specially designed for all MBA aspirants in India who are preparing for CMAT (Common Management Aptitude Test) conducted by AICTE and MH MBA- CET conducted by DTE .
+This is as per the format of the CMAT/MH MBA - CET exam.
+Test your skill in all the subjects that matter when you take the CMAT/MH MBA-CET:
+• Quantitative Technique 
+• Logical Reasoning
+ • Language Comprehension
+ • General Awareness
+
+**## Extra Features**
+1) Questions with answers 
+2) Small App size 
+3)  Simple User Interface
+4)  Button for users suggestions
+5)  Button to share the app on FaceBook, Twitter, E-mail, Whatsapp .etc
+6) Button to give your reviews about app.  After a lot of hard work we had made this application. 
+7) Totally free (ad-supported)
+8) Easy to view with support for zooming.
+9) Preparing for CMAT/MH MBA-CET exams are very easy with this app. So please don't forget to give ratings and reviews to this app in the google play market. We will always be above your expectations. Just be with us and suggest us.
+
+**## Technicality :**
+1. Cache image facility
+2. Cache Complete Rss Feeds
+3. Featured image facility 
+4. Authentication (that user needs to have application only from play store not from any other source.)
+
+3._**# ShoutOut**_
+(Under Construction) 
+
+4._**# Wedding Directory**_
+(Under Construction) 
+
+5._**# TeleVakt**_
+(Under Construction) 
