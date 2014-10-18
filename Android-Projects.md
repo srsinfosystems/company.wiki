@@ -72,11 +72,27 @@ Test your skill in all the subjects that matter when you take the CMAT/MH MBA-CE
 3. Featured image facility 
 4. Authentication (that user needs to have application only from play store not from any other source.)
 
-3._**# ShoutOut**_
-(Under Construction) 
+3._**# Alarm Clock**_
+[Alarm Clock on Play Store](https://play.google.com/store/apps/details?id=com.srs.alarmClock)
 
-4._**# Wedding Directory**_
-(Under Construction) 
+## **Description:**
+Wake up in morning with amzing favorite song.
+Alarm Clock will provide you with custom selection of song from your gallery.
 
-5._**# TeleVakt**_
-(Under Construction) 
+**## Extra Features**
+
+1. You can repeat alarm for a day.
+2. Amazing snooze facility
+3. Alarm On / Off facility
+4. Repeat Alarm
+5. Custom Song /Voice selection
+6. Alarm Day differentiation by diffrent color
+7. Listing of All set alarm
+
+**## Technicality :**
+
+1. Brodcast Receivers
+2. Services to run Alarm Screen
+3. Pending Intents
+4. Sqlite Database
+
