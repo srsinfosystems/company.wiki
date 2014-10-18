@@ -55,15 +55,15 @@ Test your skill in all the subjects that matter when you take the CMAT/MH MBA-CE
 
 **## Extra Features**
 
-1) Questions with answers 
-2) Small App size 
-3)  Simple User Interface
-4)  Button for users suggestions
-5)  Button to share the app on FaceBook, Twitter, E-mail, Whatsapp .etc
-6) Button to give your reviews about app.  After a lot of hard work we had made this application. 
-7) Totally free (ad-supported)
-8) Easy to view with support for zooming.
-9) Preparing for CMAT/MH MBA-CET exams are very easy with this app. So please don't forget to give ratings and reviews to this app in the google play market. We will always be above your expectations. Just be with us and suggest us.
+1. Questions with answers 
+2. Small App size 
+3.  Simple User Interface
+4.  Button for users suggestions
+5.  Button to share the app on FaceBook, Twitter, E-mail, Whatsapp .etc
+6. Button to give your reviews about app.  After a lot of hard work we had made this application. 
+7. Totally free (ad-supported)
+8. Easy to view with support for zooming.
+9. Preparing for CMAT/MH MBA-CET exams are very easy with this app. So please don't forget to give ratings and reviews to this app in the google play market. We will always be above your expectations. Just be with us and suggest us.
 
 **## Technicality :**
 1. Cache image facility
