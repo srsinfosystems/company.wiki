@@ -66,6 +66,7 @@ Test your skill in all the subjects that matter when you take the CMAT/MH MBA-CE
 9. Preparing for CMAT/MH MBA-CET exams are very easy with this app. So please don't forget to give ratings and reviews to this app in the google play market. We will always be above your expectations. Just be with us and suggest us.
 
 **## Technicality :**
+
 1. Cache image facility
 2. Cache Complete Rss Feeds
 3. Featured image facility 
