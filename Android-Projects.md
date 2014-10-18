@@ -28,13 +28,15 @@ What are some of the features of Shareaflash?
 6. More user friendly Interface
 
 **## Technicality :**
-1. PubNub Server socket For Chat
-2. GCM (Google Cloud Messaging)
-3. Cache image facility
-4. FFMPEG Video library (Video Compression)
-5. Different video player support
-6. Image Compression 
-7. Share Video / Images
+
+1.  PubNub Server socket For Chat
+2.  GCM (Google Cloud Messaging)
+3.  Cache image facility
+4.  FFMPEG Video library (Video Compression)
+5.  Different video player support
+6.  Image Compression 
+7.  Share Video / Images
+
 
 
 2._**# SampurnaGyan**_
