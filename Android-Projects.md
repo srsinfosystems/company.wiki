@@ -20,7 +20,7 @@ What are some of the features of Shareaflash?
 
 **## Extra Features**
 
-1. Group Chat (album specific)
+1. Group Chat (album specific) <br/>
 2. Group Chat with enabled History
 3. Video / Image uploading from device Gallery
 4. Video share and download facility
