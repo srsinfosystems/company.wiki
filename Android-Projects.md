@@ -88,6 +88,10 @@ Alarm Clock will provide you with custom selection of song from your gallery.
 5. Custom Song /Voice selection
 6. Alarm Day differentiation by diffrent color
 7. Listing of All set alarm
+8. Melody Volume setting
+9. Type of alarm 
+10.Snooze Interval 
+11.Snooze time Setting  
 
 **## Technicality :**
 
