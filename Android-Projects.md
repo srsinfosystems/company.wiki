@@ -130,7 +130,7 @@ You can create Group's from available user Contacts , to send Alert in Bulk
 11. Type of alarm 
 12. Snooze Interval 
 13. Snooze time Setting  
-14. Auto managae contact (Which are using this application)
+14. Auto manage contact (Which are using this application)
 15. Map Navigation 
 
 **## Technicality :**
@@ -145,10 +145,10 @@ You can create Group's from available user Contacts , to send Alert in Bulk
 8.  Sqlite Database
 
 5._**# SRS Currency Converter**_
-[Track Me](https://play.google.com/store/apps/details?id=com.srs.trackMe&hl=en)
+[Track Me](https://play.google.com/store/apps/details?id=com.srs.currencyconverter&hl=en)
 
 ## **Description:**
-With the help of Currency converter you Dont need to worry about latest rates .
+With the help of Currency converter you don't need to worry about latest rates .
 You can convert and calculates and can get currency rates at any time .
 
 **## Extra Features**
