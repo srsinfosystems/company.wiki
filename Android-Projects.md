@@ -145,7 +145,7 @@ You can create Group's from available user Contacts , to send Alert in Bulk
 8.  Sqlite Database
 
 5._**# SRS Currency Converter**_
-[Track Me](https://play.google.com/store/apps/details?id=com.srs.currencyconverter&hl=en)
+[SRS Currency Converter](https://play.google.com/store/apps/details?id=com.srs.currencyconverter&hl=en)
 
 ## **Description:**
 With the help of Currency converter you don't need to worry about latest rates .
