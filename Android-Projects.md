@@ -100,3 +100,49 @@ Alarm Clock will provide you with custom selection of song from your gallery.
 3. Pending Intents
 4. Sqlite Database
 
+4._**# Track Me**_
+[Track Me](https://play.google.com/store/apps/details?id=com.srs.trackMe&hl=en)
+
+## **Description:**
+With Track Me, You can mange and enjoy parties at any time , Just send location to you want
+and enjoy Party.
+
+With Track Me, You can feel more secure and safe Just hit "Send Alert"...And Here your location goes to your favorite.
+
+With Track Me you can create group of people , to send your location once . No need to add Friends one by one , just Create group and Send .
+
+For More, Track Me bless with Alarm clock manager , you can tune any tone From your SD card , Just Open barrier of Ring-tones , Now you can mange your favorite song as your Alarm Tone .
+
+You can create Group's from available user Contacts , to send Alert in Bulk
+
+**## Extra Features**
+
+1. Send location alert in Group
+2. Send location alert in to Sinle contact
+3. You can repeat alarm for a day.
+4. Amazing snooze facility
+5. Alarm On / Off facility
+6. Repeat Alarm
+7. Custom Song /Voice selection
+8. Alarm Day differentiation by diffrent color
+9. Listing of All set alarm
+10. Melody Volume setting
+11. Type of alarm 
+12. Snooze Interval 
+13. Snooze time Setting  
+14. Auto managae contact (Which are using this application)
+15. Map Navigation 
+
+**## Technicality :**
+
+1.  Google Map
+2.  GCM (Google Cloud Messaging)
+3.  Cache map
+4.  Google navigation 
+5.  Brodcast Receivers
+6.  Services to run Alarm Screen
+7.  Pending Intents
+8.  Sqlite Database
+
+
+
