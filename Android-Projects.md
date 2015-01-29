@@ -171,17 +171,10 @@ You can convert and calculates and can get currency rates at any time .
 **## Extra Features**
 For now , we are giving response for
 
-1. Group Chat (album specific) <br/>
-2. Group Chat with enabled History
-3. Video / Image uploading from device Gallery
-4. Video share and download facility
-5. Video play with different players
-6. More user friendly Interface
-
-1. Book
+1. Books <br/>
 2. DVD
-3. Health Personal Care
-4. Jewellery
+3. Health Personal Care 
+4. Jewwllery
 5. Luggage
 6. All -(For all above)
 
