@@ -162,3 +162,25 @@ You can convert and calculates and can get currency rates at any time .
 
 1.  Google Service
 
+6._**# Shop for Amazon**_
+[Shop for Amazon](http://www.amazon.com/gp/mas/dl/android?p=com.srs.awsActivity)
+
+## **Description:**
+ With the help of SRS Amazon Associates , you can readily get all list of products from Amazon.
+
+**## Extra Features**
+
+For now , we are giving response for
+1. Book
+2. DVD
+3. Health Personal Care
+4. Jewellery
+5. Luggage
+6. All -(For all above)
+
+
+**## Technicality :**
+
+1.  Amazon associate Service
+
+
