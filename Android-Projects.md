@@ -169,7 +169,6 @@ You can convert and calculates and can get currency rates at any time .
  With the help of SRS Amazon Associates , you can readily get all list of products from Amazon.
 
 **## Extra Features**
-
 For now , we are giving response for
 1. Book
 2. DVD
@@ -177,7 +176,6 @@ For now , we are giving response for
 4. Jewellery
 5. Luggage
 6. All -(For all above)
-
 
 **## Technicality :**
 
